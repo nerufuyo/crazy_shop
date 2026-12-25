@@ -1,16 +1,22 @@
-# crazy_shop
+<img src=".github/banner.jpg" alt="Crazy Shop, in a pile of sale stickers: 50% off, ends in 00:02:14, 10 categories" width="100%">
 
-A new Flutter project.
+# Crazy Shop
 
-## Getting Started
+A marketplace app in the loud Indonesian style: flash sales, countdowns, "Segera Habis" (almost gone) and a category for everything. It's a Flutter UI with sample products and no backend.
 
-This project is a starting point for a Flutter application.
+**A walk through the shop**
 
-A few resources to get you started if this is your first Flutter project:
+Start at **Feed**. Ten categories from Electronics to Finance sit in tabs along the top, with the Crazy Discount flash sale below. The heart tab is the wishlist, product cards with a "+ Keranjang" (add to cart) button.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The search bar opens its own page, and a search leads to results split into Product and Mart. Behind the menu icon is the account page, with a Gold Member Pass, activity shortcuts and settings.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Open the shop**
+
+```sh
+flutter pub get
+flutter run
+```
+
+Pictures load from the web, so you need a connection.
+
+**Good to know:** products, prices and the countdown are fixed text in the widgets, and search doesn't filter them. Home, Inbox and Transaction are placeholders, and there is no cart or checkout.
